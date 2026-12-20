@@ -2,7 +2,7 @@
   "use strict";
   if (document.getElementById("sp-iphone-quote-modal")) return;
 
-  var QUOTE_URL = "https://vps-8066c206.vps.ovh.net/api/public/quote-request";
+  var QUOTE_URL = "https://v2.solution-phone.fr/api/public/quote-request";
   var h1 = document.querySelector("main h1");
   var defaultSubject = h1
     ? h1.textContent.replace(/\s+à\s+Mâcon.*$/i, "").trim()

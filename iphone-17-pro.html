@@ -73,8 +73,16 @@
   function render(tab,row){var o=opts(tab.getAttribute('data-type'),row&&row.prix);tab.querySelector('tbody').innerHTML=o.length?o.map(function(x){return '<tr><th scope="row"><b>'+x[0]+'</b><span>'+x[1]+'</span></th><td>'+x[2]+' €</td></tr>'}).join(''):'<tr><td colspan="2">Sur devis — contactez l’équipe.</td></tr>';return !!o.length;}
   var liveScreen=false;
   if(screen){var wanted=norm(screen.getAttribute('data-ligne'));var found=valid&&rows.filter(function(r){return norm(r.modele)===wanted})[0];liveScreen=render(screen,found);}
-  fetch('https://vps-8066c206.vps.ovh.net/api/public/catalog?resource=prices').then(function(r){return r.ok?r.json():null}).then(function(d){
-    if(!d||!d.prices)return;var ok=liveScreen;
+  fetch('https://v2.solution-phone.fr/api/public/catalog?resource=prices').then(function(r){return r.ok?r.json():null}).then(function(d){
+    if(!d||!d.prices)return;var ok=false;
+    if(screen && Array.isArray(d.prices.screens)){
+      var current=d.prices.screens.find(function(r){
+        if(!r || !Array.isArray(r.prix) || r.prix.length!==5 || !r.prix.every(function(v){return v===null || (Number.isFinite(v) && v>0)}))return false;
+        var key=norm(r.modele);
+        return key===wanted || (/^(14|15|16)\s*[-/]\s*\1 plus$/.test(key) && key.split(/\s*[-/]\s*/).indexOf(wanted)>=0);
+      });
+      if(current)ok=render(screen,current);
+    }
     box.querySelectorAll('table[data-type="batterie"]').forEach(function(tab){
       var want=norm(tab.getAttribute('data-ligne'));
       var row=(d.prices.batteries||[]).filter(function(r){return norm(r.modele)===want})[0];if(!row)return;

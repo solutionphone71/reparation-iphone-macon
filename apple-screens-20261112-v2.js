@@ -146,7 +146,7 @@ window.SolutionPhoneApprovedIphoneScreens = [
       null,
       55,
       75,
-      105,
+      95,
       165
     ]
   },
@@ -156,7 +156,7 @@ window.SolutionPhoneApprovedIphoneScreens = [
       null,
       65,
       85,
-      105,
+      95,
       165
     ]
   },

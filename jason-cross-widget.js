@@ -111,7 +111,7 @@
   css.href = "/jason-widget.css?v=5";
   document.head.appendChild(css);
 
-  var brainUrl = "https://vps-8066c206.vps.ovh.net/api/public/jason-brain";
+  var brainUrl = "https://v2.solution-phone.fr/api/public/jason-brain";
   var tokenKey = "sp_sebastien_conv_token_v5";
   var historyKey = "sp_sebastien_conv_history_v5";
   var voicePrefKey = "sp_sebastien_voice_auto_v5";
