@@ -19,9 +19,9 @@
   var PHONE_SA = { href: 'tel:+33602849953', label: '06 02 84 99 53' };
 
   var SITES = {
-    phone: { host: 'solution-phone.fr', name: 'Solution Phone', sub: 'Atelier indépendant · Mâcon', logo: '/img/logo-ui.webp', phone: PHONE_SP },
-    iphone: { host: 'reparation-iphone-macon.fr', name: 'Solution Phone', sub: 'Réparation iPhone · Mâcon', badge: 'SP', phone: PHONE_SP },
-    acc: { host: 'solution-accessoires.fr', name: 'Solution Accessoires', sub: 'Une boutique Solution Phone · Mâcon', logo: '/img/logo-ui.webp', phone: PHONE_SA }
+    phone: { host: 'solution-phone.fr', name: 'Solution Phone', sub: 'Atelier indépendant · Mâcon', logo: '/img/logo-solution-phone-noir.jpeg', phone: PHONE_SP },
+    iphone: { host: 'reparation-iphone-macon.fr', name: 'Solution Phone', sub: 'Réparation iPhone · Mâcon', logo: '/img/logo-solution-phone-noir.jpeg', phone: PHONE_SP },
+    acc: { host: 'solution-accessoires.fr', name: 'Solution Accessoires', sub: 'Une boutique Solution Phone · Mâcon', logo: '/img/logo-solution-phone-noir.jpeg', phone: PHONE_SA }
   };
 
   function wa(text) { return WA + '?text=' + encodeURIComponent(text); }
@@ -98,7 +98,7 @@
     '#mc-root.mc-fixed{position:fixed}',
     '#mc-root .mc-bar{display:flex;align-items:center;gap:18px;height:100%;max-width:1280px;margin:0 auto;padding:0 clamp(16px,3vw,40px)}',
     '#mc-root .mc-brand{display:flex;align-items:center;gap:10px;min-width:0;color:#1d1d1f;text-decoration:none;white-space:nowrap}',
-    '#mc-root .mc-brand img{width:36px;height:36px;object-fit:contain;display:block}',
+    '#mc-root .mc-brand img{width:36px;height:36px;object-fit:cover;display:block;border-radius:6px;flex-shrink:0}',
     '#mc-root .mc-badge{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:#d92d28;color:#fff;font-size:11px;font-weight:800;letter-spacing:0}',
     '#mc-root .mc-brand strong{display:block;font-size:15px;font-weight:650;letter-spacing:-.02em}',
     '#mc-root .mc-brand small{display:block;margin-top:1px;font-size:11px;color:#6e6e73;font-weight:400}',
@@ -188,7 +188,7 @@
     return '<li><a' + linkAttrs(it) + '><span>' + esc(it.label) + '</span>' + (it.meta ? '<span class="mc-meta">' + esc(it.meta) + '</span>' : '') + '</a></li>';
   }
   function brandHtml() {
-    var mark = site.logo ? '<img src="' + site.logo + '" alt="" width="36" height="36">' : '<span class="mc-badge" aria-hidden="true">' + site.badge + '</span>';
+    var mark = '<img src="' + site.logo + '" alt="" width="36" height="36">';
     return '<a class="mc-brand" href="/" aria-label="' + esc(site.name) + ' — accueil">' + mark + '<span><strong>' + esc(site.name) + '</strong><small>' + esc(site.sub) + '</small></span></a>';
   }
   function telHtml() {
