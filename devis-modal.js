@@ -162,7 +162,14 @@
         statusEl.textContent =
           "Demande enregistrée (" +
           receipt.reference +
-          "). Un récapitulatif vient de vous être envoyé par e-mail et l’équipe vous répond très vite.";
+          "). Un récapitulatif vient de vous être envoyé par e-mail et l’équipe vous répond très vite. ";
+        var prefLink = document.createElement("a");
+        prefLink.href = "https://www.google.com/preferences/source?q=solution-phone.fr";
+        prefLink.target = "_blank";
+        prefLink.rel = "noopener";
+        prefLink.style.cssText = "display:inline-block;margin-top:6px;color:#065f46;text-decoration:underline;font-weight:800";
+        prefLink.textContent = "⭐ Ajouter Solution Phone à vos sources préférées Google";
+        statusEl.appendChild(prefLink);
         window.dataLayer = window.dataLayer || [];
         window.dataLayer.push({
           event: "devis_email_envoye",
