@@ -33,7 +33,7 @@ TEL_TXT = '03 85 33 06 89'
 NB = ' '
 BUSINESS_ID = 'https://solution-phone.fr/#business'
 QUALIREPAR = ('Réparateur labellisé QualiRépar. 25 € déjà déduits de nos tarifs de réparation de smartphone : '
-              'grâce au Bonus Réparation QualiRépar quand la réparation est éligible, offerts par Solution Phone sinon.')
+              'grâce au Bonus Réparation QualiRépar quand la réparation est éligible, sans remise équivalente hors éligibilité.')
 
 QUAL_ECRAN = [
     ('compatible', 'Compatible', 'Le choix économique pour un usage courant.'),
@@ -238,10 +238,10 @@ def bloc_qualirepar():
 def bloc_deroule():
     return ('<section class="block" aria-labelledby="h-deroule"><h2 id="h-deroule">Comment se passe la réparation ?</h2>'
             '<ol class="steps">'
-            '<li>' + typo('Vous passez au <strong>21 rue Gambetta à Mâcon</strong>, sans rendez-vous, ou vous envoyez votre demande sur WhatsApp ou par e-mail.') + '</li>'
-            '<li>' + typo('L’équipe vérifie la panne et la pièce disponible, puis vous annonce le prix final. Rien ne commence sans votre accord.') + '</li>'
-            '<li>' + typo('La réparation est généralement faite en moins d’une heure si la pièce est en stock. Affichage, tactile, charge et capteurs sont contrôlés avant de vous rendre l’iPhone.') + '</li>'
-            '<li>' + typo('La réparation est garantie 6 mois. Paiement par carte, espèces (1 000 € maximum), Apple Pay ou virement.') + '</li>'
+            '<li>' + typo('Vous passez au <strong>21 rue Gambetta à Mâcon</strong>, sans rendez-vous (places gratuites 10 minutes juste devant le magasin et 30 minutes gratuites partout ailleurs en ville), ou vous envoyez votre demande sur WhatsApp ou par e-mail.') + '</li>'
+            '<li>' + typo('Test gratuit (0 €) au comptoir s’il n’y a pas de démontage (diagnostic poussé avec ouverture ou nettoyage port de charge : 10 € ; démontage-remontage après chute sans pièce : 20 €). Rien ne commence sans votre accord sur le prix final.') + '</li>'
+            '<li>' + typo('100 % des écrans d’iPhone sont en stock permanent (ou sur commande pour le lendemain) : la réparation est généralement faite en moins d’une heure. Affichage, tactile, charge et capteurs sont contrôlés avant restitution.') + '</li>'
+            '<li>' + typo('La réparation est garantie 6 mois. Paiement par carte, espèces (1 000 € maximum), Apple Pay, virement ou chèque.') + '</li>'
             '</ol></section>\n')
 
 
@@ -253,6 +253,7 @@ def pied():
             '<p class="legal">© 2014–2026 Solution Phone · '
             '<a href="https://solution-phone.fr/cgv.html">Mentions légales &amp; CGV</a>'
             '<a href="https://solution-phone.fr/politique-confidentialite.html">Confidentialité</a>'
+            '<a href="https://www.google.com/preferences/source?q=solution-phone.fr" target="_blank" rel="noopener">⭐ Source préférée Google</a>'
             '<a href="#" data-sp-consent-manage>Gérer mes cookies</a></p>'
             '</div></footer>\n')
 

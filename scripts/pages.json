@@ -241,7 +241,7 @@
    "meta": "Solution Phone, réparateur labellisé QualiRépar à Mâcon : 25 € déjà déduits de nos tarifs de réparation de smartphone, sans dossier ni remboursement à attendre.",
    "eyebrow": "Réparateur labellisé QualiRépar",
    "h1": "QualiRépar : 25 € déjà déduits de votre réparation",
-   "intro": "Réparateur labellisé QualiRépar. 25 € déjà déduits de nos tarifs de réparation de smartphone : grâce au Bonus Réparation QualiRépar quand la réparation est éligible, offerts par Solution Phone sinon.",
+   "intro": "Réparateur labellisé QualiRépar. 25 € déjà déduits de nos tarifs de réparation de smartphone : grâce au Bonus Réparation QualiRépar quand la réparation est éligible, sans remise équivalente hors éligibilité.",
    "sections": [
     {
      "h2": "Qu’est-ce que QualiRépar ?",
@@ -256,15 +256,15 @@
       [
        "<strong>Aucun dossier à remplir</strong>, aucun remboursement à attendre.",
        "<strong>Les 25 € sont déjà déduits</strong> des prix affichés sur ce site : ce sont des prix finaux.",
-       "Quand votre réparation est éligible au Bonus Réparation, c’est lui qui finance ces 25 €.",
-       "Quand elle ne l’est pas, Solution Phone vous offre les 25 € : vous payez le même prix final."
+       "Quand votre réparation est éligible au Bonus Réparation QualiRépar, les 25 € sont déduits directement de votre facture en caisse.",
+       "Hors critères d’éligibilité du fonds QualiRépar, aucune remise équivalente n’est appliquée : l’équipe vérifie l’éligibilité avec vous au comptoir avant toute intervention."
       ]
      ]
     },
     {
      "h2": "Quelles réparations sont éligibles au Bonus ?",
      "contenu": [
-      "Les conditions d’éligibilité sont fixées par le dispositif (type d’appareil, nature de la panne, réparation réalisée par un réparateur labellisé). L’équipe les vérifie pour vous et s’occupe des démarches. Dans tous les cas, nos tarifs de réparation de smartphone intègrent déjà les 25 €."
+      "Les conditions d’éligibilité sont fixées par le dispositif (type d’appareil, nature de la panne, réparation réalisée par un réparateur labellisé). L’équipe les vérifie pour vous au comptoir avant intervention et s’occupe de toutes les démarches."
      ]
     },
     {
